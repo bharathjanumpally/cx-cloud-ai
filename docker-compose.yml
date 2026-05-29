@@ -1,0 +1,7 @@
+services:
+  fastapi-demo:
+    build:
+      context: .
+      dockerfile: examples/fastapi_demo/Dockerfile
+    ports:
+      - "8000:8000"

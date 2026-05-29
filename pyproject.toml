@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cx-cloud-ai"
+version = "0.1.1"
+description = "Distributed AI orchestration toolkit for customer service platforms"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  {name = "Bharath Janumpally"}
+]
+keywords = [
+  "customer-service",
+  "contact-center",
+  "ai",
+  "routing",
+  "distributed-systems",
+  "audit",
+  "sla"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["fastapi>=0.110", "uvicorn>=0.27"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/bharathjanumpally/cx-cloud-ai"
+Repository = "https://github.com/bharathjanumpally/cx-cloud-ai"
+
+[tool.setuptools.packages.find]
+include = ["cx_cloud_ai*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
